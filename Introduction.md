@@ -1,0 +1,3 @@
+Welcome to the Servidor-Web wiki!
+
+En esta wiki podrás encontrar los aspectos más relevantes que conciernen al Servidor-Web de la aplicación de gestión de espacios. En la sección "Controllers" se explica el funcionamiento de cada uno de los controladores de los que dispone el servidor "EspacioController", "ReservaController" y "GerenteController". En la sección mensajería por otro lado se comenta la forma de comunicación elegida en la aplicación.
