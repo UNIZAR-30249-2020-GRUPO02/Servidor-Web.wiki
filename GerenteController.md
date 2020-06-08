@@ -1,0 +1,2 @@
+En este controlador se dispone de un único método utilizado por los gerentes de la aplicación para acceder a la sección "Gerencia" introduciendo su usuario y contraseña. El método es el siguiente:
+* Método @GetMapping (con path = "/signIn") de nombre logIn que recibe como parámetros un nombre de usuario y contraseña.
