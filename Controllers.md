@@ -1,1 +1,5 @@
-Explicación controllers.
+Existen 3 controladores, uno para espacios, otro para las reservas y otro para el gerente. En cada uno se han implementado las funciones necesarias para gestionar las peticiones http del cliente. En el controlador de espacios se dispone de los siguientes métodos: 
+* Un método @GetMapping llamado obtenerInformacion (con path="/getInfo") para pedir los datos de un espacio en concreto. Para llamarlo se suministra la id del espacio requerido.
+* Otro método @GetMapping llamado buscar (con path = "/search") para solicitar una lista de todos los espacios que cumplan con los requisitos solicitados.
+* Otro método @GetMapping llamado obtenerPorEdificioYTipo (con path = "/getInfoFiltered") que filtra los espacios por edificio y tipo de espacio (parámetros suministrados), devolviendo todos los que se correspondan con dicha búsqueda.
+* Un método @PatchMapping con nombre modificarDatos (con path = "/modifySpace") que recibe un objeto DatosDTO con lso parámetros que se desea modificar de un espacio en concreto.
