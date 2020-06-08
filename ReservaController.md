@@ -1,0 +1,6 @@
+En este controlador se llevan a cabo todas las operaciones de gestión de las peticiones que conciernen a las reservas de la aplicación. Las cuales son:
+* Método @PostMapping(path = "/createReserva") con nombre "crear" la cual recibe un objeto ReservaDTO con todos los datos necesarios para crear una nueva reserva en la aplicación. Esta se pasa en el body del mensaje.
+* Método @GetMapping(path = "/getReservasById") de nombre "getReservaById" la cual recibe un id (en formato string) como parámetro para así buscar una reserva en concreto.
+* Método @PatchMapping(path = "/changeState/{id}") de nombre "cambiarEstado". Recibe como parámetros el id, el nuevo estado que se desea aplicar a la reserva y el motivo del cambio de estado de dicha reserva.
+* Método @GetMapping(path = "/getHorarios") de nombre "getHorarios". Recibe el id de un espacio, una fecha de inicio y una de fin, y con estos datos recupera la disponibilidad (está o no reservada) de dicho espacio en las fechas introducidas.
+* Método @GetMapping(path = "/getReservasFiltradas") con nombre "getFilteredReservas". Recibe como parámetro un edificio, tipo de espacio, fecha de inicio, fecha de fin, hora de inicio, hora de fin y el estado que se busca. Con todos estos datos se realiza una búsqueda de todas las reservas que cumplen dichos campos.
