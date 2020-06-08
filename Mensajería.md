@@ -1,0 +1,1 @@
+La comunicación entre los servidores web y de aplicación se lleva a cabo mediante el broker de mensajes RabbitMQ. Para lo cual se creó la clase "Emisor" en la cual se declararon una cola de entrada y una de salida, además de dos métodos: uno para enviar y otro para recibir mensajes.
